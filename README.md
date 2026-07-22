@@ -8,6 +8,8 @@ Isso só vai deixar o script ativo na sua sessão atual.
 
 Para manter o script rodando sempre que você ligar/reiniciar o PC, crie um serviço e o inicie com o comando:
 
+Obs: para criar um serviço no ubuntu, siga esse tutorial: https://github.com/Pedrohrn/oracle_machine_hunter/blob/main/criando_servico_ubuntu.README.md
+
 ```bash
 sudo systemctl start meu_servico.service # machine_hunter.service
 ```
