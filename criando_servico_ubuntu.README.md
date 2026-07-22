@@ -54,22 +54,6 @@ servem pra adicionar as mensagens de erro a um arquivo de log pra voce acompanha
 
 ---
 
-### seção `[Install]`
-
-```ini
-[Install]
-```
-
-Define como o serviço será integrado ao processo de inicialização do sistema.
-
-```ini
-WantedBy=multi-user.target
-```
-
-Indica que o serviço deverá ser iniciado automaticamente durante a inicialização normal do Ubuntu.
-
----
-
 ## salvar o arquivo
 
 # No Nano:
