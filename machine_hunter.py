@@ -1,16 +1,3 @@
-# voce pode rodar o script abaixo com
-# python3 nome_que_salvou_o_script.py
-
-# mas isso só vai deixar o script ativo na sua sessão atual
-# para manter o script rodando sempre que voce ligar/reiniciar o pc, crie um serviço e o inicie com o comando:
-# sudo systemctl start meu_servico.service # machine_hunter.service
-
-# atualizar os servicos daemon
-# sudo systemctl daemon-reload
-
-# atualizar o servico do script - ao atualizar o arquivo
-# sudo systemctl restart meu_servico.service # machine_hunter.service
-
 import oci
 import time
 import subprocess # pra enviar a notificaçao de sucesso pelo ubuntu
